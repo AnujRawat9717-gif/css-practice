@@ -1,0 +1,346 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+
+}
+
+main{
+    width: 100%;
+    height: 100%;
+    background-color:rgb(231, 214, 210);
+    display: flex;
+    flex-direction: column;
+    position: relative;
+
+}
+
+nav{
+    height: 12%;
+    width: 100%;
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+nav h1{
+    margin-left: 8%;
+
+}
+.navBox1{
+    margin-left: 18%;
+    display: flex;
+    gap: 5%;
+}
+.navBox1 p {
+    margin-right: 15px;
+    font-weight: 400;
+}
+.navBox1 p:hover{
+    text-decoration: underline;
+}
+.navBox2{
+    position: absolute;
+    right: 100px;
+    display: flex;
+    gap: 40px;
+}
+.cart{
+    font-size: 30px;
+    color: aliceblue;
+    height: fit-content;
+    
+}
+.menu{
+    font-size: 30px;
+    color: aliceblue;
+    height: fit-content;
+}
+
+
+.center{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    gap: 5%;
+    
+    
+}
+section{
+    height: 100%;
+    width: 100%;
+    
+    display: flex;
+    justify-content: space-between;
+}
+.box{
+    width: 35%;
+    height: 100%;
+    margin-left: 10%;
+  
+
+
+}
+section .box h2 span{
+    font-size: 30px;
+    margin-right: 10px;
+}
+section .box h2{
+    color: green;
+    font-weight: 400;
+    font-size: 20px;
+}
+section .box h1{
+    font-size: 80px;
+    font-weight: 400;
+    margin-bottom: 30px;
+    line-height: 60px;
+}
+section .box p{
+    color: rgb(72, 69, 69);
+    margin-bottom: 30px;
+}
+section .box h4{
+    height: 10%;
+
+}
+.colorChoice{
+    width: 60%;
+    height: 10%;
+    display: flex;
+    justify-content: space-between;
+}
+section .colorChoice .option1{
+    height: 35px;
+    width: 35px;
+    background-color: grey;
+    border-radius: 100%;
+}
+section .colorChoice .option2{
+    height: 35px;
+    width: 35px;
+    background-color: rgb(241, 168, 160);
+    border-radius: 100%;
+}
+section .colorChoice .option3{
+    height: 35px;
+    width: 35px;
+    background-color: rgb(230, 88, 111);
+    border-radius: 100%;
+}
+
+    
+
+.image{
+    width: 50%;
+    height: 100%;
+    background-color: rgb(73, 118, 158);
+    background-image: url(https://c.pxhere.com/photos/2c/b3/woman_female_lady_caucasian_snowing-1329964.jpg!d);
+    background-size: cover;
+    border-radius: 20px;
+    box-shadow: 3px 3px rgb(188, 142, 128);
+    position: relative;
+}
+
+.price{
+    position: absolute;
+    top: 20px;
+    left: 5%;
+    background-color: rgb(219, 235, 244);
+    border-radius: 50px;
+    padding: 10px 25px;
+    font-weight: 900;
+}
+
+.rating{
+    position: absolute;
+    top: 20px;
+    right: 2%;
+    background-color: rgb(242, 232, 220);
+    border-radius: 50px;
+    padding: 5px 20px;
+    width:fit-content;
+}
+.rating p{
+    font-size: 15px;
+    font-weight: bolder;
+    color: grey;
+}
+.rating span{
+    margin-left: 10px;
+    color: green;
+}
+.bag{
+    position: absolute;
+    bottom: 10%;
+    right: -3%;
+    width: 10vmax;
+    height: 10vmax;
+    border-radius: 10vmax;
+    background-color:rgb(91, 124, 50);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: aliceblue;
+    font-size: 100%;
+    
+}
+.bag span{
+    font-size: 30px;
+}
+
+.bag p{
+    font-size: auto;
+    
+
+}
+
+aside{
+    height: 100%;
+    width: 10%;
+    margin-right: 5%;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+aside .img1{
+    width: 100%;
+    height: 20%;
+    background-image: url(https://c.pxhere.com/photos/2c/b3/woman_female_lady_caucasian_snowing-1329964.jpg!d);
+    border: 3px solid black;
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 2px 2px rgb(235, 192, 65);
+}
+aside .img2{
+    width: 100%;
+    height: 20%;
+    background-image: url(https://images.meesho.com/images/products/580382294/dxfqp_512.webp?width=512);
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 2px 2px rgb(235, 192, 65);
+}
+aside .img3{
+    width: 100%;
+    height: 20%;
+    background-image: url(https://mastroraphael.com/cdn/shop/files/pleasLeo251981mod.jpg?v=1755699100&width=1800);
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 2px 2px rgb(235, 192, 65);
+}
+aside .img4{
+    width: 100%;
+    height: 20%;
+    background-image: url(https://media.silhouettedesignstore.com/media/catalog/product/cache/07724bc829ac4d331e977e053f440786/d/4/d466345_1_1.jpg);
+    background-size: cover;
+    border-radius: 10px;
+    box-shadow: 2px 2px rgb(235, 192, 65);
+}
+
+
+footer{
+
+    height: 15%;
+    width: 100%;
+    display: flex;
+    
+
+}
+.leftFooter{
+    
+    width: 40%;
+    height: 80%;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    
+
+  
+}
+.leftFooter span{
+    color: green;
+    background-color: bisque;
+    border-radius: 10px;
+    font-size: 25px;
+}
+#leftbox1{
+    padding: 0% 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-right: 2px solid black;
+    gap: 10px;
+
+}
+
+#leftbox2{
+    padding: 0% 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-right: 2px solid black;
+    gap: 10px;
+
+}
+#leftbox3{
+    padding: 0% 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+
+}
+
+
+.rightFooter{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+
+    background-color: rgb(235, 225, 223);
+    border: 2px solid rgb(231, 186, 177);;
+    border-radius: 10px;
+    margin: 20px;
+    height: 50px;
+    width: 40%;
+    box-shadow: 3px 3px rgb(176, 167, 167);
+}
+#rightbox1{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    
+    border-right: 3px solid black;
+    padding-right: 10px;
+}
+#rightbox2{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  
+    border-right: 3px solid black;
+    padding-right: 10px;
+}
+#rightbox3{
+    display: flex;
+    justify-content: space-between;
+    height: fit-content;
+    gap: 20px;
+  
+}
+
+   
+
+
